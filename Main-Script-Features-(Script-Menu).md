@@ -127,3 +127,105 @@ These are the main script features that will appear in the `Lua Scripts` menu wh
 > Explodes a waypoint that you have put on the map with blimp and orbital cannon explosions, spawning 20 meters above and going down on it.
 - Sneaky Explosion
 > Will make the `Orbital Strike Waypoint` not blamed (anonymous explosion).
+### Auto Car-Suicide
+- Auto Car-Suicide
+> Automatically explodes your car when you are in range of another player, suicide-bombing them.
+- Car-Suicide Sneaky
+> Makes the explosions not blamed on you.
+### Legit Rapid-Fire
+- Legit Rapid-Fire (fast-switch)
+> Quickly switches to grenades and back to your weapon after you shot something. Useful with Sniper, RPG, Grenade Launcher.
+- Legit Rapid-Fire Delay (ms)
+> Set the delay (in milliseconds) for the switching to and from the grenades.
+## Tools
+### Smooth TP
+- Smooth Teleport
+> Teleports you to your selected waypoint with a smooth camera animation.
+- Smooth Teleport Frames (v2)
+> When enabled, smooth teleport will take you along for the ride, teleporting you (or your car) to the camera every frame.
+- Reset Camera
+> If something went horribly wrong, use this buttong to disable script camera rendering and destroy the current camera you are using.
+- SmoothTP Settings
+    - Speed modifier (x) /10
+    > Speed Modifider for smooth-tp, multiplicative. This will divide by 10, as sliders cannot take non-integers
+    - Height of cam transition
+    > Set the heigh of the camera (in meters) for the transition.
+### Draw Features
+- Draw Position
+> Draws your precise Vector3 position at the top-left of your scren.
+- Draw Entity Pool
+> Draws the current rendered entity pool (peds, vehicles, objects, pickups) at the top-left of your screen
+- Entity Pool Settings
+> Settings for where you want to draw each text for each pool, along with if you want them to be drawn at all
+- Text Size (/10)
+> The text size for the `Draw Entity Pool` Feature
+### Yoink Control
+- Yoink Control of All __
+> Requests control of the entities that you have selected in a range that you have selected. Keep in mind that this can and will break sessions.
+- Yoink Control Settings
+    - Range for Yoink
+    > Set the range for the request control, in meters.
+    - Toggleables, what you want to take control of:
+        - Peds
+        - Vehicles
+        - Objects
+        - Pickups
+## Vehicle Options
+### Vehicle Tools
+- Display Vehicle Rotation and Speed
+> Displays your current vehicle's rotation (pitch, roll, yaw) as well as its speed and velocity (scalar vs vector) in the middle of your screen.
+- Set Vehicle Always Upside-Down
+> Sets your vehicle to always be upside-down, and you can turn it with the `A` and `D` keys. `CTRL` to pitch down. Useful with the oppressor MKII.
+- Vehicle Fast Custom-Turn
+> Makes your vehicle turn a set amount with the `A` and `D` keys. Useful for tight corners or drifting.
+- Vehicle Fast Custom-Turn Scale (/10)
+> Sets the speed/scale for `Vehicle Fast Custom-Turn`.
+### Unlock Options
+- Unlock Vehicle that you Shoot
+> Attempts to unlock the vehicle that you shoot. Works on player-owned vehicles.
+- Unlock Vehicle that you try to get into
+> Attempts to unlock the vehicle that you try to get into. Might not work on player-owned vehicles, as some of them don't even let you try to open the door.
+- Turn Car On Instantly
+> Turns the car that you are trying to get into instantly, skipping the animation of you putting your keys in and starting it.
+### Auto-Features
+- Auto-'perf' on getting in a vehicle
+> Executes the command `perf` upon you getting into a vehicle, fully upgrading it, performance-wise.
+- Auto-'tune' on getting in a vehicle
+> Executes the command 'tune' upon you getting into a vehicle, fully upgrading it, appearance-wise.
+### Velocity Multiplier
+- Velocity Multiplier (BIND TO HOLD)
+> While enabled, mutliplies your vehicle velocity by a set amount. Bind this to a keybind, with the `HOLD` option enabled for better performance.
+- Velocity Multiplier (Bound to LShift)
+> Velocity multiplier bound to Left-Shift for the Left-Shift enjoyers out there.
+- Velocity Multiplier Multiplier (/100)
+> Value to set which will multiply your velocity. Divide this number by 100, so 120 == 1.20, 110 == 1.10, etc.
+## Spawn Features
+### Generate Spawn Features
+> Generates the spawn features. This will take a moment as to reduce instability and lag. Will not work if features are being generated or have been generated.
+### Peds
+- Cleanup all spawned peds
+> Deletes all spawned peds
+- Ped spawn features are now generated here.
+### Objects
+- Cleanup all spawned objects
+> Deletes all spawned objects
+- Object spawn features are now generated here.
+### Spawn Frozen?
+- Spawn Frozen?
+> Spawns the peds or objects frozen in place. No physics will get them to move.
+### Spawn Godmode?
+- Spawn Godmode?
+> Spawns the peds or objects in godmode, making them unkillable and indestructible.
+
+----
+
+# Settings
+## Invisible Explosion
+- Invisible Explosion
+> Makes explosions invisible throughout the script.
+## Audible Explosion
+- Audible Explosion
+> Makes explosions audible throughout the script.
+## Enable/Disable Notifications.
+- Enable/Disable Notifications
+> Enables/Disables notifications throughout the script that toast useful information, but can get annoying.
