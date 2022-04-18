@@ -77,53 +77,53 @@ These are the main script features that will appear in the `Lua Scripts` menu wh
     - Populate the Map
     > Calls a native function `MISC.POPULATE_NOW()` to attempt to populate the map. Not sure if this works, though.
 ## PvP/PvE Helper
+### Silent Aimbot
 - Silent Aimbot
-    - Silent Aimbot
-    > A configurable silent aimbot. "Silent" meaning that you do not turn your head to shoot.
-    - Silent Aim Settings
-        - Silent Aimbot Damage
-        > Sadly not accurate, but it gets the job done. How much damage the bullets of the aimbot will deal.
-        - Silent Aimbot Range
-        > Range (in meters) for the silent aimbot targetting players/peds.
-        - Silent Aimbot FOV
-        > FOV (Field-of-View) in which players/peds can be targeted. Useful if trying to look legit.
-        - Vehicle Mode
-        > Removes line-of-sight checks. Done to make silent aim work for vehicles. Please do note that the FOV is taken FROM THE VEHICLE, NOT FROM WHERE YOU ARE FACING.
-        - Legit Silent-Aim
-        > If you have Line-of-Sight, attempts to shoot a bullet from you to the player. Doesn't always work if they're moving too fast.
-        - Vehicle-Head Check
-        > Will check if the selected player is in a vehicle. If they are in a vehicle, and HEAD isn't selected, will target their head automatically to increase chances of killing.
-        - Target ONLY NPCs
-        > Toggle this to ONLY silent aimbot NPCs. Toggle off for ONLY players.
-        - Targetable Hitboxes (will have to select one to get silent aimbot to work)
-            - Head
-            - Body
-            - Pelvis
-            - Toe
-            - Hand
-- Vehicle Aimbot
-    - Helicopter Aimbot
-    > Points the helicopter (or plane) your are in to the nearest player.
-    - Modify Missile Speed
-    > Modifies the `global` variable that accounts for missile speed of vehicles, using the value from `Set Missile Speed`
-    - Set Missile Speed
-    > Sets the value for `Modify Missile Speed`
-- RPG Aimbot
-    - RPG Aimbot/Most Vehicles
-    > Uses settings set by you for an RPG Aimbot. This uses only REGULAR RPG, and can work with some vehicles that shoot rockets, like the buzzard.
-    - RPG Aimbot Settings
-        - Enable Javelin Mode
-        > When enabled, will fly make the rocket fly up before homing onto the nearest player. It is advised to use "RPG LOS Remove" for this, as this will still use normal RPG Aimbot Line-of-Sight checks without enabling this.
-        - RPG Aimbot Radius
-        > Set the radius, in meters, for RPG Aimbot.
-        - RPG Speed Multiplier
-        > Sets the speed for RPG Aimbot. 100 is a good amount. 1 is impossibly slow, and 10 stays just behind oppressor MKIIs.
-        - RPG LOS Remove
-        > Removes Line-of-Sight checks for RPG Aimbot.
-        - RPG Dashcam?
-        > Allows you to spectate what RPG Aimbot is doing with the rocket. Advised to use with `Javelin Mode` for epicness.
-- Orbital Waypoint
-    - Orbital Strike Waypoint
-    > Explodes a waypoint that you have put on the map with blimp and orbital cannon explosions, spawning 20 meters above and going down on it.
-    - Sneaky Explosion
-    > Will make the `Orbital Strike Waypoint` not blamed (anonymous explosion).
+> A configurable silent aimbot. "Silent" meaning that you do not turn your head to shoot.
+- Silent Aim Settings
+    - Silent Aimbot Damage
+    > Sadly not accurate, but it gets the job done. How much damage the bullets of the aimbot will deal.
+    - Silent Aimbot Range
+    > Range (in meters) for the silent aimbot targetting players/peds.
+    - Silent Aimbot FOV
+    > FOV (Field-of-View) in which players/peds can be targeted. Useful if trying to look legit.
+    - Vehicle Mode
+    > Removes line-of-sight checks. Done to make silent aim work for vehicles. Please do note that the FOV is taken FROM THE VEHICLE, NOT FROM WHERE YOU ARE FACING.
+    - Legit Silent-Aim
+    > If you have Line-of-Sight, attempts to shoot a bullet from you to the player. Doesn't always work if they're moving too fast.
+    - Vehicle-Head Check
+    > Will check if the selected player is in a vehicle. If they are in a vehicle, and HEAD isn't selected, will target their head automatically to increase chances of killing.
+    - Target ONLY NPCs
+    > Toggle this to ONLY silent aimbot NPCs. Toggle off for ONLY players.
+    - Targetable Hitboxes (will have to select one to get silent aimbot to work)
+        - Head
+        - Body
+        - Pelvis
+        - Toe
+        - Hand
+### Vehicle Aimbot
+- Helicopter Aimbot
+> Points the helicopter (or plane) your are in to the nearest player.
+- Modify Missile Speed
+> Modifies the `global` variable that accounts for missile speed of vehicles, using the value from `Set Missile Speed`
+- Set Missile Speed
+> Sets the value for `Modify Missile Speed`
+### RPG Aimbot
+- RPG Aimbot/Most Vehicles
+> Uses settings set by you for an RPG Aimbot. This uses only REGULAR RPG, and can work with some vehicles that shoot rockets, like the buzzard.
+- RPG Aimbot Settings
+    - Enable Javelin Mode
+    > When enabled, will fly make the rocket fly up before homing onto the nearest player. It is advised to use "RPG LOS Remove" for this, as this will still use normal RPG Aimbot Line-of-Sight checks without enabling this.
+    - RPG Aimbot Radius
+    > Set the radius, in meters, for RPG Aimbot.
+    - RPG Speed Multiplier
+    > Sets the speed for RPG Aimbot. 100 is a good amount. 1 is impossibly slow, and 10 stays just behind oppressor MKIIs.
+    - RPG LOS Remove
+    > Removes Line-of-Sight checks for RPG Aimbot.
+    - RPG Dashcam?
+    > Allows you to spectate what RPG Aimbot is doing with the rocket. Advised to use with `Javelin Mode` for epicness.
+### Orbital Waypoint
+- Orbital Strike Waypoint
+> Explodes a waypoint that you have put on the map with blimp and orbital cannon explosions, spawning 20 meters above and going down on it.
+- Sneaky Explosion
+> Will make the `Orbital Strike Waypoint` not blamed (anonymous explosion).
