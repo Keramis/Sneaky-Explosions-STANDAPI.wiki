@@ -1,21 +1,21 @@
-# These are the main script features that will appear in the `Lua Scripts` menu when you run the script.
+These are the main script features that will appear in the `Lua Scripts` menu when you run the script.
 
 ---
 
-## Lobby features
-### Explosion Features
+# Lobby features
+## Explosion Features
 - Everyone explode-suicides
 > This makes everyone explode with an explosion that is blamed on them, making it appear as though they have commited suicide.
-### Black Plague Crash All
+## Black Plague Crash All
 > This will attempt to make everyone's game crash with an invalid model. It takes some time to go through everyone, as it needs to sync and spawn the object multiple times.
-### Removes
+## Removes
 - Freemode Death All
 > This will send script events to everyone that attempts to kill their freemode script (which runs the online freemode) in an attempt to kick them.
 - AIO Kick All
 > This will send all kick script events that I currently know to everyone in the session, but it takes some time as it goes through multiple iterations.
 - Slower, but better AIO
 > This will enable another script event iteration for AIO Kick, in ALL and on single players. This will make it a bit slower, but it might work better.
-### Other Features/Tools
+## Other Features/Tools
 - Remove Vehicle Godmode for All
 > This removes vehicle godmode for every single player, basically setting their vehicle to *can be damaged*
 - Teleport Everyone's Vehicles to Ocean
@@ -27,29 +27,29 @@
 - Check Entire Lobby for Godmode
 > This will check every single connected player for godmode, along with checking for interior and cutscenes to prevent false-flags.
 
-## Weapon Features
-### Sticky Bomb Gun
+# Weapon Features
+## Sticky Bomb Gun
 - Improved Stickybomb Gun
 > When enabled, marks entities/coordinates that you shoot to be exploded.
 - Explode All Stickybombs
 > Explodes the entities/coordinates that you have marked.
 - Clear Stickybombs
 > Clears the list of marked entities/coordinates that you have shot.
-### Extinction Gun
+## Extinction Gun
 - Better Extinction Gun
 > When enabled, will mark entities that you shoot for deletion.
 - Extinct
 > Will delete the entities that you have marked, as well as clear the list, so no invalid handles will attempt to be deleted. **Please do keep in mind that sometimes you will need to walk close to the entity for it to be registered as "deleted".**
 - Clear Extinct List
 > Clears the entities that you have marked from your to-be-deleted list without deleting them.
-### Proximity Mine Gun
+## Proximity Mine Gun
 - Proximity Mine Gun
 > When enabled, will mark coordinates to explode upon any ped (including you) getting near it.
 - Enable/Disable Proximity Mines
 > When enabled, enables the proximity mines. When disabled, it will not check for and peds until you turn it back on.
 - Clear Proximity Mines
 > Clears all the marked coordinates that you have shot for proximity mines.
-### KillAura
+## KillAura
 - Kill Aura
 > Shoots peds in a radius, configurable with settings.
 - Kill Aura Settings
@@ -73,7 +73,7 @@
     > Will spawn a pedestrian on you, if you want to test things on it.
     - Populate the Map
     > Calls a native function `MISC.POPULATE_NOW()` to attempt to populate the map. Not sure if this works, though.
-### PvP/PvE Helper
+## PvP/PvE Helper
 - Silent Aimbot
     - Silent Aimbot
     > A configurable silent aimbot. "Silent" meaning that you do not turn your head to shoot.
