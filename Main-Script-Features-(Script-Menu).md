@@ -3,6 +3,9 @@ These are the main script features that will appear in the `Lua Scripts` menu wh
 ---
 
 # Lobby features
+
+---
+
 ## Explosion Features
 - Everyone explode-suicides
 > This makes everyone explode with an explosion that is blamed on them, making it appear as though they have commited suicide.
