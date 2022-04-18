@@ -13,15 +13,15 @@ I attempted to make this as comprehensible as possible. If you don't understand 
 ---
 
 ## Credits:
-> Jayphen (helped a lot earlier on in my scripting, helped with memory allocation)
-Nowiry (helped a lot, can't even begin)
-Ren (helped me a lot through the beginning and middle parts)
-Aaron (for helping me out with whitelisting and understanding tables a lot better)
-Lance (I stole his player actions setup in the beginning)
-zPrism (for letting me test stuff with him)
-ValidLocket (for being a homie)
-Daveeagle (for being a long-time friend of mine)
-Chloe (for being there for me when I was down)
+- Jayphen (helped a lot earlier on in my scripting, helped with memory allocation)
+- Nowiry (helped a lot, can't even begin)
+- Ren (helped me a lot through the beginning and middle parts)
+- Aaron (for helping me out with whitelisting and understanding tables a lot better)
+- Lance (I stole his player actions setup in the beginning)
+- zPrism (for letting me test stuff with him)
+- ValidLocket (for being a homie)
+- Daveeagle (for being a long-time friend of mine)
+- Chloe (for being there for me when I was down)
 
 ---
 
