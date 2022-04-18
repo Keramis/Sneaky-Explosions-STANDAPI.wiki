@@ -1,4 +1,4 @@
-## Welcome to the `Sneaky-Explosions-STANDAPI` wiki!
+## Welcome to the `KeramiScript/Sneaky-Explosions-STANDAPI` wiki!
 
 Click through the wiki to see the features list, as well as get a detailed description of each feature.
 
