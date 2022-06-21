@@ -66,14 +66,12 @@ These are the player script features that will appear in a list at the bottom of
 ### Toss Player Around
 - Toss Player Around
 > Does anonymous, no-damage explosions on the player, ragdolling them around. Takes the settings (Invisible/Audible) from the `Main Script Features/Settings`.
-- Get Weapon Impact
-> Saves the coordinates that you shoot for later usage.
-- Weapon Imact Debug
-> Toasts the current saved coordinates from `Get Weapon Impact`.
-- Clear Location Memory
-> Clears the current saved location from `Get Weapon Impact`.
-- Better Toss
-> Attempts to toss the selected player to the saved location from `Get Weapon Impact`. Ergo, `Get Weapon Impact` is necessary for this feature to work properly. Might not network explosions on players, since lag and all that, but you can do it on yourself to arrive somewhere in style.
+## Teleport Entities
+- Teleport Entities to Player
+    - Dump All Peds on Player
+    - Dump All Vehicles on Player
+    - Dump All Objects on Player
+    - Dump All Pickups on Player
 ## Toxic Features
 ### Invalid Warehouse Invite
 - Invalid Warehouse Invite
@@ -85,6 +83,12 @@ These are the player script features that will appear in a list at the bottom of
 > Sends the player all the script events that I know to attempt to kick them from the lobby.
 - Plague Crash
 > Spawns an invalid model on the player in an attempt to crash their game.
+- Bad Outfit Crash
+> Spawns a ped with an invalid outfit on the player.
+- Bad Net Vehicle Crash
+> Spawns cars with invalid mods on the player. Anonymous.
+- Rope Crash LOBBY
+> Crashes the entire with a lobby with a rope. Anonymous.
 # Settings
 ## Blacklist from Silent Aimbot
 - Blacklist from Silent Aimbot
@@ -92,6 +96,10 @@ These are the player script features that will appear in a list at the bottom of
 ## Blacklist from Auto-Car Suicide
 - Blacklist from Auto-Car Suicide
 > This will blacklist the player from Auto-Car suicide, letting them get close to you if you are in a vehicle without blowing you (and them) up. **(Useful if playing with friends)**
+## Hate Player
+- Hate Player
+> Executes `aimblacklist` on every other player except them, blacklisting everyone from
+silent aimbot except them. This takes some time and lags the first time you run it.
 
 ---
 
