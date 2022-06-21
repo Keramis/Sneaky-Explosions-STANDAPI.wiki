@@ -76,7 +76,7 @@ These are the main script features that will appear in the `Lua Scripts` menu wh
     > Calls a native function `MISC.POPULATE_NOW()` to attempt to populate the map. Not sure if this works, though.
 ## PvP/PvE Helper
 ### Silent Aimbot
-- Silent Aimbot
+- Silent Aimbot 2.0
 > A configurable silent aimbot. "Silent" meaning that you do not turn your head to shoot.
 - Silent Aim Settings
     - Silent Aimbot Damage
@@ -85,20 +85,17 @@ These are the main script features that will appear in the `Lua Scripts` menu wh
     > Range (in meters) for the silent aimbot targetting players/peds.
     - Silent Aimbot FOV
     > FOV (Field-of-View) in which players/peds can be targeted. Useful if trying to look legit.
-    - Vehicle Mode
-    > Removes line-of-sight checks. Done to make silent aim work for vehicles. Please do note that the FOV is taken FROM THE VEHICLE, NOT FROM WHERE YOU ARE FACING.
-    - Legit Silent-Aim
-    > If you have Line-of-Sight, attempts to shoot a bullet from you to the player. Doesn't always work if they're moving too fast.
-    - Vehicle-Head Check
-    > Will check if the selected player is in a vehicle. If they are in a vehicle, and HEAD isn't selected, will target their head automatically to increase chances of killing.
-    - Target ONLY NPCs
-    > Toggle this to ONLY silent aimbot NPCs. Toggle off for ONLY players.
+    - FOV Check
+    > Enables/Disables the FOV check, allowing you to hit anywhere on the visible screen.
+    - LOS Check
+    > Enables/Disables the Line-Of-Sight check. Please do note that this does NOT mean you can wallbang like in earlier versions, but you can shoot behind you.
     - Targetable Hitboxes (will have to select one to get silent aimbot to work)
         - Head
         - Body
         - Pelvis
-        - Toe
-        - Hand
+    - Advanced
+        - Set speed (default bullet speed is -1. This only will apply to
+        projectile weapons, hitscan weapons will still be hitscan.)
 ### Vehicle Aimbot
 - Helicopter Aimbot
 > Points the helicopter (or plane) your are in to the nearest player.
@@ -109,6 +106,16 @@ These are the main script features that will appear in the `Lua Scripts` menu wh
 ### RPG Aimbot
 - RPG Aimbot/Most Vehicles
 > Uses settings set by you for an RPG Aimbot. This uses only REGULAR RPG, and can work with some vehicles that shoot rockets, like the buzzard.
+- Rocket Settings
+    - RPG
+    - Homing RPG
+    - Oppressor MKII
+    - B11 Barrage
+    - B11 Regular
+    - Chernobog
+    - Grenade Launcher
+    - Compact EMP Launcher
+    - Tear Gas (may not sync)
 - RPG Aimbot Settings
     - Enable Javelin Mode
     > When enabled, will fly make the rocket fly up before homing onto the nearest player. It is advised to use "RPG LOS Remove" for this, as this will still use normal RPG Aimbot Line-of-Sight checks without enabling this.
@@ -120,6 +127,20 @@ These are the main script features that will appear in the `Lua Scripts` menu wh
     > Removes Line-of-Sight checks for RPG Aimbot.
     - RPG Dashcam?
     > Allows you to spectate what RPG Aimbot is doing with the rocket. Advised to use with `Javelin Mode` for epicness.
+    - Enable PTFX
+    > Enables particles on the rocket, allowing other players to "see" your rocket.
+    - Only Target Airborne Targets
+    > Only targets people that are in the air.
+    - Multi-Target
+    > If a missile is targetting a player, then it picks another player to target.
+    Works well with B11 Barrage.
+    - Target Peds (MULTI-TARGET)
+    > Targets pedestrians with Multi-Target. If regular multi-target is selected, it will
+    prioritize it over this.
+    - PTFX SETTINGS (ADVANCED)
+        - PTFX Scale (don't change this, higher values cause lag and don't network)
+        - PTFX Name
+        - PTFX Dictionary
 ### Orbital Waypoint
 - Orbital Strike Waypoint
 > Explodes a waypoint that you have put on the map with blimp and orbital cannon explosions, spawning 20 meters above and going down on it.
@@ -142,7 +163,7 @@ These are the main script features that will appear in the `Lua Scripts` menu wh
 - Smooth Teleport Frames (v2)
 > When enabled, smooth teleport will take you along for the ride, teleporting you (or your car) to the camera every frame.
 - Reset Camera
-> If something went horribly wrong, use this buttong to disable script camera rendering and destroy the current camera you are using.
+> If something went horribly wrong, use this buttong to disable script camera rendering and destroy the current camera you are using. Works with any camera issues, not just smooth-teleport.
 - SmoothTP Settings
     - Speed modifier (x) /10
     > Speed Modifider for smooth-tp, multiplicative. This will divide by 10, as sliders cannot take non-integers
@@ -151,6 +172,8 @@ These are the main script features that will appear in the `Lua Scripts` menu wh
 ### Draw Features
 - Draw Position
 > Draws your precise Vector3 position at the top-left of your scren.
+- Draw Rotation
+> Draws your rotation, from your head, at the top-middle of your screen.
 - Draw Entity Pool
 > Draws the current rendered entity pool (peds, vehicles, objects, pickups) at the top-left of your screen
 - Entity Pool Settings
@@ -168,6 +191,18 @@ These are the main script features that will appear in the `Lua Scripts` menu wh
         - Vehicles
         - Objects
         - Pickups
+- TP All __ to Yourself
+    - Peds
+    - Vehicles (some crash risk)
+    - Objects (some crash risk)
+    - Pickups
+- Clear Area
+    - Clear Area of Peds
+    - Clear Area of Vehicles
+    - Clear Area of Objects
+    - Clear Area of Pickups
+    - Clear ALL Ropes (doesn't sync)
+    - Clear Area Range
 ## Vehicle Options
 ### Vehicle Tools
 - Display Vehicle Rotation and Speed
@@ -197,6 +232,13 @@ These are the main script features that will appear in the `Lua Scripts` menu wh
 > Velocity multiplier bound to Left-Shift for the Left-Shift enjoyers out there.
 - Velocity Multiplier Multiplier (/100)
 > Value to set which will multiply your velocity. Divide this number by 100, so 120 == 1.20, 110 == 1.10, etc.
+### Other Tidbits
+- Switch Vehicle Seats
+> Switches your seat in your current vehicle. Starts at -1 for driver's seat.
+- Small Boost Up
+> Boosts your vehicle up, useful for jumps on a bike.
+- Up Boost Multiplier
+> Multiplier for the `Small Boost Up` feature.
 ## Spawn Features
 ### Generate Spawn Features
 > Generates the spawn features. This will take a moment as to reduce instability and lag. Will not work if features are being generated or have been generated.
@@ -214,6 +256,12 @@ These are the main script features that will appear in the `Lua Scripts` menu wh
 ### Spawn Godmode?
 - Spawn Godmode?
 > Spawns the peds or objects in godmode, making them unkillable and indestructible.
+## Helpers
+- Teleport safe codes
+> Teleports the safe codes from the Agency missions (like from the strip club and
+tequila-la).
+- Drone ESP
+> Still in development. Draws lines to nearby drones, for easier PvP.
 
 ----
 
