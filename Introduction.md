@@ -4,8 +4,6 @@ Click through the wiki to see the features list, as well as get a detailed descr
 
 I attempted to make this as comprehensible as possible. If you don't understand something, ask about it in the Stand server (`#share-discussions`) or in the KeramiScript discord server (`#support`).
 
-### Please note that `The Milk Man (Owner)` now owns the server, and I have cut ties with the server as well as the script. This will be my final release of the script. (Version 7.)
-
 ----
 
 ### Thank you to everyone who helped me out.
