@@ -257,12 +257,28 @@ These are the main script features that will appear in the `Lua Scripts` menu wh
 - Spawn Godmode?
 > Spawns the peds or objects in godmode, making them unkillable and indestructible.
 ## Helpers
+### Mission Helpers
 - Teleport safe codes
 > Teleports the safe codes from the Agency missions (like from the strip club and
 tequila-la).
 - Drone ESP
 > Still in development. Draws lines to nearby drones, for easier PvP.
+- Teleport to G's Cache
+> Teleports the player to G's cache, if it is near you, making it easier to find.
+- Teleport to Delivery Schedule
+> Teleports the player to the Delivery Schedule that is used for missions, such as the Acid Lab resupply missions.
+- Teleport to Nearest Fuse
+> Teleports the player to the nearest fuse object; useful for missions where it is needed (such as the Avon Hertz missions).
+### Custom Entity ESP
 
+### Custom Entity Teleportation
+- Teleport to ped hash...
+> Teleports the player to the nearest ped matching the hash, if it finds one that is rendered.
+- Teleport to object hash...
+> Teleports the player to the nearest object matching the has, if it finds one that is rendered.
+### Settings
+- Model Hash vs Model Name
+> Off (default): Input model hashes (integers) for teleportation. On: Input model names for teleportation.
 ----
 
 # Settings
